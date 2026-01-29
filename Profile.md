@@ -19,7 +19,7 @@ I build intelligent platforms that accelerate business decisions and drive reven
 * Technologies: RAG, LLM APIs, prompt engineering, analytical scoring engines 
 
 ### 2. SmartRoute: Intelligent Order Routing System ([Wiki](https://github.com/Goelanubhav/Goelanubhav-portfolio/wiki/AI%E2%80%90Driven-Logistics-Decision-Automation-Platform))
-> AI-powered vendor evaluation platform transforming weeks of manual analysis into hours of standardized, bias-free decision-making
+> A sophisticated logistics automation platform that streamlines international and domestic shipping operations
 
 * Built LLM-powered rules engine replacing manual routing guides, codifying 180+ routing rules across 10 logistics partners to automate decision-making for ~500 daily shipments
 * Implemented learning feedback loops and monitoring frameworks to continuously improve routing accuracy, speed, and consistency 
