@@ -1,6 +1,6 @@
 # Hi, I'm Anubhav 👋
 
-**Solutions Architect | Pre-Sales Engineering | AI-Powered Enterprise Systems**
+**Solutions Architect | AI-Powered Enterprise Systems | ERP, Integrations & Automation**
 
 Welcome to my technical portfolio showcasing hands-on program management, data-driven modeling, and AI/ML engineering work. This repository demonstrates my ability to translate complex business requirements into scalable technical solutions through predictive analytics, intelligent automation, and optimization frameworks.
 
