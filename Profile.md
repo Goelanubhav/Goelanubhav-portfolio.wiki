@@ -2,7 +2,7 @@
 
 **Solutions Architect | Pre-Sales Engineering | AI-Powered Enterprise Systems**
 
-I build intelligent platforms that accelerate business decisions and drive revenue growth. 
+Welcome to my technical portfolio showcasing hands-on program management, data-driven modeling, and AI/ML engineering work. This repository demonstrates my ability to translate complex business requirements into scalable technical solutions through predictive analytics, intelligent automation, and optimization frameworks.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/goel-anubhav/)
 [![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:goel.anubhav@gmail.com)
