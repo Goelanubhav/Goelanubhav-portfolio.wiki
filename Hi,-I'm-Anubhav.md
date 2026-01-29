@@ -4,8 +4,8 @@
 
 I build intelligent platforms that accelerate business decisions and drive revenue growth. 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/your-profile)
-[![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/goel-anubhav/)
+[![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:goel.anubhav@gmail.com)
 
 ---
 
