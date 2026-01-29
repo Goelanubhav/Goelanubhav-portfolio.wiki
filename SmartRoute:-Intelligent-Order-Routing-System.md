@@ -1,4 +1,3 @@
-# SmartRoute: Intelligent Order Routing System
 
 ## Overview
 
