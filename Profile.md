@@ -30,7 +30,7 @@ I build intelligent platforms that accelerate business decisions and drive reven
 * Coming Soon
 * Coming Soon
 
-### 4. AI-Powered Cybersecurity Intelligence Platform (RAG-based) ([Wiki](https://github.com/Goelanubhav/product-evaluation-system-docs/wiki/Product-Evaluation-System-%E2%80%90-Documentation))
+### 4. AI-Powered Cybersecurity Intelligence Platform (RAG-based) ([Wiki](https://github.com/Goelanubhav/Goelanubhav-portfolio/wiki/AI%E2%80%90Powered-Cybersecurity-Intelligence-Platform-(RAG%E2%80%90based)))
 > AI-powered vendor evaluation platform transforming weeks of manual analysis into hours of standardized, bias-free decision-making
 
 * Architected and deployed end-to-end RAG system ingesting and normalizing unstructured EOL bulletins, security advisories, and CVEs from 5 network vendors into structured, actionable intelligence 
