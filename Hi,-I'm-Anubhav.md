@@ -1,0 +1,41 @@
+# Hi, I'm Anubhav 👋
+
+**Solutions Architect | Pre-Sales Engineering | AI-Powered Enterprise Systems**
+
+I build intelligent platforms that accelerate business decisions and drive revenue growth. 
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/your-profile)
+[![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:your.email@example.com)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Vendor Software Assessment Platform  ([Wiki](https://github.com/Goelanubhav/product-evaluation-system-docs/wiki/Product-Evaluation-System-%E2%80%90-Documentation))
+> AI-powered vendor evaluation platform transforming weeks of manual analysis into hours of standardized, bias-free decision-making
+
+*  Developed configurable assessment platform leveraging RAG and LLMs to analyze vendor solutions against weighted criteria, auto-generating strengths/weaknesses analysis, composite scores, strategic fit assessments, and executive summaries for sales and post-sales teams 
+* Created dynamic UI with customizable evaluation frameworks supporting accelerated decision-making 
+* Technologies: RAG, LLM APIs, prompt engineering, analytical scoring engines 
+
+### 2. AI-Driven Logistics Decision Automation Platform ([Wiki](https://github.com/Goelanubhav/product-evaluation-system-docs/wiki/Product-Evaluation-System-%E2%80%90-Documentation))
+> AI-powered vendor evaluation platform transforming weeks of manual analysis into hours of standardized, bias-free decision-making
+
+* Built LLM-powered rules engine replacing manual routing guides, codifying 180+ routing rules across 10 logistics partners to automate decision-making for ~500 daily shipments
+* Implemented learning feedback loops and monitoring frameworks to continuously improve routing accuracy, speed, and consistency 
+* Technologies: GPT-4/Claude APIs, rules engines, prompt engineering, multi-agent workflows, Python
+
+### 3. Intelligent Decision Automation Platform ([Wiki](https://github.com/Goelanubhav/product-evaluation-system-docs/wiki/Product-Evaluation-System-%E2%80%90-Documentation))
+> AI-powered vendor evaluation platform transforming weeks of manual analysis into hours of standardized, bias-free decision-making
+* Coming Soon
+* Coming Soon
+
+### 4. AI-Powered Cybersecurity Intelligence Platform (RAG-based) ([Wiki](https://github.com/Goelanubhav/product-evaluation-system-docs/wiki/Product-Evaluation-System-%E2%80%90-Documentation))
+> AI-powered vendor evaluation platform transforming weeks of manual analysis into hours of standardized, bias-free decision-making
+
+* Architected and deployed end-to-end RAG system ingesting and normalizing unstructured EOL bulletins, security advisories, and CVEs from 5 network vendors into structured, actionable intelligence 
+* Implemented semantic asset-to-device mapping using vector embeddings across 1500+ EOL/security bulletins, 500+ software types and 25,000+ hardware products, enabling network-wide risk visibility, maintenance planning, and upgrade recommendations 
+* Technologies: Python, LangChain, Pinecone/Postgres, OpenAI/Anthropic APIs, semantic search, vector embeddings
+
+
+*Building AI-powered enterprise solutions that accelerate revenue and reduce risk through intelligent automation*
