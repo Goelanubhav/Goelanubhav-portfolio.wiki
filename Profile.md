@@ -18,7 +18,7 @@ I build intelligent platforms that accelerate business decisions and drive reven
 * Created dynamic UI with customizable evaluation frameworks supporting accelerated decision-making 
 * Technologies: RAG, LLM APIs, prompt engineering, analytical scoring engines 
 
-### 2. AI-Driven Logistics Decision Automation Platform ([Wiki](https://github.com/Goelanubhav/product-evaluation-system-docs/wiki/Product-Evaluation-System-%E2%80%90-Documentation))
+### 2. AI-Driven Logistics Decision Automation Platform ([Wiki](https://github.com/Goelanubhav/Goelanubhav-portfolio/wiki/AI%E2%80%90Driven-Logistics-Decision-Automation-Platform))
 > AI-powered vendor evaluation platform transforming weeks of manual analysis into hours of standardized, bias-free decision-making
 
 * Built LLM-powered rules engine replacing manual routing guides, codifying 180+ routing rules across 10 logistics partners to automate decision-making for ~500 daily shipments
