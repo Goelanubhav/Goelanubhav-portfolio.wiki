@@ -1,34 +1,106 @@
-# Customer Shipment Route Code Prediction Platform
-AI/ML-Powered Logistics Automation
+# Route Code Prediction Decision Platform  
+**AI/ML-Powered Logistics**
 
-This platform transforms the route code assignment process from a slow, legacy TMS-dependent system into an **ML-powered instant decision engine**. It eliminates sequential bottlenecks in the supply chain by predicting logistics network paths with **97-99% accuracy** in under 100 milliseconds.
+The **Route Code Prediction Decision Platform** transforms logistics network path assignment from a slow, TMS-dependent process into an ML-powered instant decision engine. By replacing opaque Excel-based logic with a **Random Forest Classifier**, the system achieves **97%+ accuracy** while reducing decision time from **seconds to milliseconds**.
 
-## 🛠 Functionality
-The platform replaces opaque, Excel-based business logic and manual TMS configurations with a **Random Forest Classifier** trained on 65,000 historical shipments. 
+---
 
-*   **Instant Prediction:** The system processes five key attributes—**Ship From Location, Ship To Country, Service Level, Shipping Preference, and Inco Terms**—to determine the optimal route code.
-*   **Real-Time Data Pipeline:** It utilizes a Python-based pipeline (scikit-learn, Pandas, and SQLAlchemy) to validate data, encode features, and execute predictions in a production environment.
-*   **Automated Decisioning:** The system provides "Instant Order Release," meaning orders are no longer queued in the TMS for routing, preventing delays to distribution centers.
+## 🛠 Functional Overview
 
-## 📋 Use Case
-In the legacy system, shipments faced a "sequential bottleneck" where each order took 4-5 seconds to process, leading to 72 hours of processing time for 65,000 shipments. During peak periods (200 shipments/hour), this caused significant delays as distributors waited for orders to be released.
+The platform determines the **Route Code** for each shipment, which is the foundational data point driving **carrier selection, transit time, and fulfillment strategy**.
 
-**New Workflow Example:**
-1.  **Order Created:** An order is placed for a shipment from a manufacturing site in Japan (Ship From) to a customer with "Express" service and "CIP" Inco terms.
-2.  **ML Prediction:** The system identifies a pattern (e.g., **O2C**: Manufacturing → 3PL Origin → Customer).
-3.  **Confidence Check:** If the prediction confidence is **above 70%**, the route is auto-approved and assigned instantly.
-4.  **Manual Exception:** If the system encounters an "unseen" or unknown value, it flags the shipment for **manual review** rather than making a bad prediction.
+---
 
-## 🌟 Benefits
-*   **Massive Speed Increase:** Decision time was reduced from 8-10 seconds to **less than 100ms**, representing a 98.8% improvement in speed.
-*   **Throughput Scalability:** The platform achieved a **100x increase in throughput**, remaining stable even during high-volume peak periods.
-*   **Business Agility:** New route onboarding now takes **one week** instead of the 2-4 weeks required for legacy TMS configuration.
-*   **Operational Savings:** The system avoids the need for expensive TMS license upgrades or performance tuning by offloading the routing logic to a standalone service.
-*   **High Accuracy:** Validated against 13,000 unseen test shipments, the Random Forest model maintained a **97.2% F1-score**.
+## 🚚 Logistics Network Mapping
+
+The system categorizes shipments into specific structures based on the involvement of **3PLs (Third-Party Logistics)**:
+
+| Code | Network Structure | Use Case |
+|-----|------------------|----------|
+| **O2C** | Mfg → 3PL(O) → Customer | Single 3PL at origin; standard outbound |
+| **C2D** | Mfg → 3PL(D) → Customer | Single 3PL at destination; standard outbound |
+| **D3C** | Mfg → Customer | No 3PL (Direct delivery to customer) |
+| **O2D** | Mfg → 3PL(O) → 3PL(D) → Customer | Multi-leg; complex routing requirements |
+
+---
+
+## 📋 The Bottleneck (Problem Statement)
+
+The legacy system relied on complex routing rules embedded in **Excel formulas and macros**, leading to critical challenges:
+
+- **Sequential Bottleneck**: Processing 65,000 shipments took **72 hours per quarter**
+- **Performance Lag**: During peak volume (200 shipments/hour), orders were queued, delaying shipment processing
+- **Technical Debt**: Opaque logic buried in configuration tables required **4–5 days** for even minor changes
+
+---
+
+## 🧠 The ML Solution
+
+The platform uses a **Random Forest Classifier** trained on **65,000 historical shipments**, leveraging five key attributes:
+
+- Ship From Location  
+- Ship To Country  
+- Service Level  
+- Shipping Preference  
+- Inco Terms  
+
+---
+
+## 📊 Model Performance Comparison
+
+After testing four algorithms on **13,000 unseen shipments**, Random Forest was selected for its superior performance:
+
+| Algorithm | Accuracy | Precision | Recall | F1-Score |
+|---------|----------|-----------|--------|----------|
+| **Random Forest** | **97.20%** | **96.80%** | **97.5%** | **97.10%** |
+| Gradient Boosting | 96.80% | 96.30% | 96.9% | 96.60% |
+| Logistic Regression | 91.50% | 89.80% | 92.3% | 91.00% |
+| Decision Tree | 89.30% | 87.20% | 90.1% | 88.60% |
+
+---
+
+## ⚡ Real-Time Prediction Pipeline
+
+The entire prediction completes in **under 100ms**:
+
+1. **Data Validation (10ms)**  
+   Validates input attributes such as Site and Inco Terms  
+2. **Feature Encoding (5ms)**  
+   Converts categorical values to numeric representations (e.g., `USA → 13`)  
+3. **ML Prediction (50ms)**  
+   An ensemble of 100 trees determines the optimal route  
+4. **Confidence Check (1ms)**  
+   Auto-approves predictions with >70% confidence; otherwise flags for manual review  
+5. **Database Update (20ms)**  
+   Assigns the route or triggers the manual review workflow  
+
+---
+
+## 🌟 Business Benefits
+
+| Metric | Legacy (TMS/Excel) | New ML Platform | Improvement |
+|------|--------------------|-----------------|-------------|
+| Decision Time | 4–10 seconds | <100ms | **98.8% Faster** |
+| Throughput | Sequential / Limited | 100× Increase | Bottlenecks Eliminated |
+| Order Release | Queued / Delayed | Instant Release | Streamlined Distribution |
+| New Route Onboarding | 2–4 Weeks | 1 Week | **50% Faster** |
+| Change Management | 1–2 Weeks | Days / Hours | Rapid Adaptation |
+
+---
 
 ## 🚀 Key Features
-*   **AI/ML Core:** Powered by a **Random Forest ensemble learning algorithm** selected for its superior performance over Gradient Boosting and Decision Trees.
-*   **Confidence Scoring:** Every prediction undergoes a **Confidence Check (1ms)**; only high-confidence results are auto-approved, ensuring system reliability.
-*   **Continuous Learning Loop:** The system monitors daily prediction volumes and includes a **quarterly retraining cycle** where new validated shipment data is merged with historical data to improve the model.
-*   **Standalone Prediction Service:** Built with **Python 3.10** and a **PostgreSQL (Supabase)** database, the service is decoupled from the ERP to prevent brittle integrations.
-*   **Shadow Mode Deployment:** The system was initially rolled out in "shadow mode" to build stakeholder trust by proving accuracy against human decisions before full implementation.
+
+- **Continuous Learning**: Quarterly retraining using newly validated shipments  
+- **Fail-Fast Security**: Low-confidence or unknown values are routed for manual review  
+- **Cost Avoidance**: Eliminates need for expensive TMS upgrades or additional licenses  
+- **Shadow Mode Deployment**: Built stakeholder trust by validating predictions against human decisions before full rollout  
+
+---
+
+## 💻 Technology Stack
+
+- **Language**: Python 3.10  
+- **ML Framework**: scikit-learn v1.3.0  
+- **Database**: PostgreSQL (Supabase)  
+- **Data Tools**: Pandas, SQLAlchemy  
+- **Model Persistence**: Joblib (pickle format)  
